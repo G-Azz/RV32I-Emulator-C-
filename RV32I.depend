@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1762363458 source:c:\users\msi\desktop\cpu\rv32i\main.cpp
+	<cstdint>
+	<vector>
+	<iostream>
+	<stdexcept>
+	<string>
+	<sstream>
+	<iomanip>
+

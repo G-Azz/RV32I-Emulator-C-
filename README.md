@@ -173,29 +173,6 @@ Run it and you should see registers and memory printed (hex).
 - **Branching**
   - Create mini loops with `BEQ/BNE` and verify `pc` changes.
 
----
-
-## 🧭 Roadmap (nice next steps)
-
-- **RV32M** extension: `MUL/DIV/REM` (funct7=0x01 in `OP` class).
-- **Compressed (C) extension**: 16-bit instructions & halfword fetch.
-- **Traps/CSRs**: implement a simple machine‐mode (mstatus, mepc, mcause) for `ECALL/EBREAK`.
-- **ELF loader**: load compiled RV32I binaries (`riscv32-unknown-elf-gcc`) and run them.
-- **Tracer**: optional `traceStep()` that dumps `pc`, decoded mnemonic, and reg/mem writes.
-- **Unaligned emulation**: rather than trapping, emulate split accesses (configurable).
-
----
-
-## 🐛 Troubleshooting
-
-- **`std::to_string` not found**  
-  Use `-std=gnu++11` or newer, or use `std::ostringstream`. This project avoids `to_string` in core code.
-- **Link/runtime errors on Windows**  
-  Prefer **MinGW-w64** (modern GCC) over ancient MinGW; set Code::Blocks compiler to *GNU GCC Compiler (MinGW-w64)*.
-- **Everything prints decimal**  
-  Use `std::hex << std::showbase` to switch stream format; reset with `std::dec`.
-
----
 
 ## 📚 Glossary
 
@@ -207,15 +184,4 @@ Run it and you should see registers and memory printed (hex).
 - **Opcode / funct3 / funct7**: Fields in the 32-bit instruction used for decoding.  
 - **I/S/B/U/J**: Instruction formats (immediate layouts).
 
----
-
-## 📝 License
-
-Educational use encouraged. Choose a license that suits you (MIT/Apache-2.0/GPL-3.0).  
-Add `LICENSE` to your repo and mention it here.
-
----
-
-## 🙌 Credits
-
-Built for learning RISC-V and emulator design. Inspired by the RV32I spec and classic teaching emulators.
+.
